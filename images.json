@@ -67,14 +67,14 @@
   },
   {
     "id": "IMG-007",
-    "file": "images/IMG-007.webp",
+    "file": "images/IMG-007-black-tech.jpg",
     "section": "專長",
     "type": "概念",
     "ratio": "4:3",
-    "ref": "無",
-    "prompt": "Warm cinematic digital illustration, deep navy blue and radiant gold palette with soft warm light, polished premium style: an extreme close-up of a premium shoe insole, smooth dark insole with eight small round black tourmaline stones set at pressure points and gentle raised massage dots, a modern athletic shoe beside it, soft studio lighting on a warm wooden surface, elegant product still life, no people, no faces, no text, no letters, no numbers, no watermark, no logo.",
-    "caption": "亞伯安鞋墊與黑膽石特寫",
-    "alt": "亞伯安健康機能鞋墊特寫，黑膽石與按摩凸點"
+    "ref": "使用者提供的健康黑科技黑膽石投影片（1.jpg）",
+    "prompt": "使用者提供的圖片，未另外生成",
+    "caption": "健康黑科技黑膽石投影片",
+    "alt": "健康黑科技黑膽石投影片，穴道按摩鞋墊與 EVA Pro3 中底"
   },
   {
     "id": "IMG-008",
